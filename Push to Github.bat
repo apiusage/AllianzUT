@@ -1,16 +1,9 @@
-@echo off
-cd /d C:\Users\bston\Dropbox\AllianzUT
+cd C:\Users\bston\Dropbox\AllianzUT
 
-:: Pull latest from GitHub (rebase keeps local commits on top)
-git pull origin main --rebase
-
-:: Stage all changes (respects .gitignore, so data/ is excluded)
 git add .
+git commit -m "Initial commit"
 
-:: Commit staged changes
-git commit -m "Updates"
+git remote remove origin
+git remote add origin https://github.com/apiusage/AllianzUT.git
 
-:: Force push local to GitHub (local always wins)
-git push origin main --force
-
-pause
+git push -u origin main
