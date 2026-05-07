@@ -1,7 +1,5 @@
 import streamlit as st
 
-st.title("📊 DCA Break-even Calculator")
-
 col1, col2 = st.columns(2)
 with col1:
     initial_capital = st.number_input("Initial Investment ($)", min_value=0, value=150000, step=1000)
