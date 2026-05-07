@@ -10,9 +10,16 @@ with col2:
     current_price = st.number_input("Current Market Price ($)", min_value=0.01, value=6.86, step=0.01)
     dca_amount = st.number_input("Additional Investment ($)", min_value=0, value=50000, step=1000)
 
-st.link_button(
-    "View on Endowus - Allianz Income and Growth Fund SGD-Hedged (Dist.)",
-    "https://endowus.com/investment-funds-list/allianz-income-and-growth-fund-sgd-hedged-dist-LU0943347566"
+st.markdown(
+    """
+    <a href="https://endowus.com/investment-funds-list/allianz-income-and-growth-fund-sgd-hedged-dist-LU0943347566"
+       target="_blank">
+        <button style="padding:10px 16px; border-radius:8px; border:none; cursor:pointer;">
+            View on Endowus - Allianz Income and Growth Fund SGD-Hedged (Dist.)
+        </button>
+    </a>
+    """,
+    unsafe_allow_html=True
 )
 
 if buy_price > 0 and current_price > 0:
